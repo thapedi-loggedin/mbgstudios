@@ -1,0 +1,25 @@
+# MBG Studios
+
+MBG Studios is a South African photography and videography studio run by two engineer-brothers with over fifteen years of experience in construction and multimedia production.
+
+## Services
+- Studio photography (product, portrait, brand)
+- Videography (commercials, events, narrative)
+- Event coverage (weddings, corporate, live)
+- Construction progress documentation (photography and video)
+
+## Website sections
+- About: brothers, engineering background, construction expertise
+- Portfolio: Studio, Events, Construction Progress galleries
+- Services, Testimonials, Contact and booking enquiry
+- Blog: equipment, construction photography, podcasting in South Africa, about MBG, client guides
+
+## Blog topics (20 articles)
+Recording and camera equipment, room treatment, on-set audio, construction shoot schedules and safety, investor updates from progress media, starting podcasts in South Africa, load shedding for recording, podcast hosting, why MBG was built, hybrid studio and site workflow, hiring photographers for events, progress packages, photography vs videography, client brief checklist.
+
+## Contact
+- Instagram: https://instagram.com/mbgstudios
+- Booking and contact forms on the homepage
+
+## Site credit
+Website built by MBG Digital.
